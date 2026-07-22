@@ -1,0 +1,255 @@
+{
+  "title": "รายงานผลคะแนนเลือกตั้ง (อย่างไม่เป็นทางการ)",
+  "subTitle": "การเลือกตั้งนายกองค์การบริหารส่วนตำบล A",
+  "districtName": "อำเภอเมืองอุดรธานี จังหวัดอุดรธานี",
+  "electionDate": "30 ส.ค. 2569",
+  "electionTime": "เวลา 08:00 - 17:00 น.",
+  "campaignSlogan": "#สุจริต โปร่งใส เที่ยงธรรม เป็นกลาง",
+  "ectName": "สำนักงานคณะกรรมการการเลือกตั้งประจำจังหวัดอุดรธานี",
+  "ectUrl": "https://www.ect.go.th/th/udonthani",
+  "ectPhone": "042 211 116-7",
+  "candidates": [
+    {
+      "id": 1,
+      "name": "นายก 1",
+      "party": "กลุ่มร่วมใจพัฒนา",
+      "color": "#FBBF24"
+    },
+    {
+      "id": 2,
+      "name": "นายก 2",
+      "party": "กลุ่มก้าวหน้าท้องถิ่น",
+      "color": "#8B5CF6"
+    },
+    {
+      "id": 3,
+      "name": "นายก 3",
+      "party": "กลุ่มรักบ้านเกิด",
+      "color": "#F97316"
+    },
+    {
+      "id": 4,
+      "name": "นายก 4",
+      "party": "กลุ่มพัฒนาคุณธรรม",
+      "color": "#10B981"
+    },
+    {
+      "id": 5,
+      "name": "นายก 5",
+      "party": "อิสระ",
+      "color": "#06B6D4"
+    }
+  ],
+  "districts": [
+    {
+      "id": 1,
+      "name": "เขตเลือกตั้งที่ 1"
+    },
+    {
+      "id": 2,
+      "name": "เขตเลือกตั้งที่ 2"
+    }
+  ],
+  "stations": [
+    {
+      "id": 1,
+      "name": "หน่วยเลือกตั้งที่ 1",
+      "districtId": 1,
+      "voters": 300,
+      "voted": 250,
+      "ballots_received": 320,
+      "ballots_used": 250,
+      "ballots_good": 230,
+      "ballots_bad": 5,
+      "ballots_no_vote": 15,
+      "ballots_remaining": 70,
+      "candidate_votes": {
+        "1": 150,
+        "2": 40,
+        "3": 10,
+        "4": 20,
+        "5": 5
+      }
+    },
+    {
+      "id": 2,
+      "name": "หน่วยเลือกตั้งที่ 2",
+      "districtId": 1,
+      "voters": 300,
+      "voted": 200,
+      "ballots_received": 320,
+      "ballots_used": 200,
+      "ballots_good": 180,
+      "ballots_bad": 6,
+      "ballots_no_vote": 14,
+      "ballots_remaining": 120,
+      "candidate_votes": {
+        "1": 120,
+        "2": 15,
+        "3": 10,
+        "4": 15,
+        "5": 20
+      }
+    },
+    {
+      "id": 3,
+      "name": "หน่วยเลือกตั้งที่ 3",
+      "districtId": 1,
+      "voters": 400,
+      "voted": 330,
+      "ballots_received": 420,
+      "ballots_used": 330,
+      "ballots_good": 310,
+      "ballots_bad": 7,
+      "ballots_no_vote": 13,
+      "ballots_remaining": 90,
+      "candidate_votes": {
+        "1": 20,
+        "2": 10,
+        "3": 250,
+        "4": 20,
+        "5": 10
+      }
+    },
+    {
+      "id": 4,
+      "name": "หน่วยเลือกตั้งที่ 4",
+      "districtId": 1,
+      "voters": 800,
+      "voted": 700,
+      "ballots_received": 820,
+      "ballots_used": 700,
+      "ballots_good": 680,
+      "ballots_bad": 8,
+      "ballots_no_vote": 12,
+      "ballots_remaining": 120,
+      "candidate_votes": {
+        "1": 500,
+        "2": 100,
+        "3": 50,
+        "4": 30,
+        "5": 0
+      }
+    },
+    {
+      "id": 5,
+      "name": "หน่วยเลือกตั้งที่ 5",
+      "districtId": 1,
+      "voters": 150,
+      "voted": 140,
+      "ballots_received": 170,
+      "ballots_used": 140,
+      "ballots_good": 120,
+      "ballots_bad": 9,
+      "ballots_no_vote": 11,
+      "ballots_remaining": 30,
+      "candidate_votes": {
+        "1": 100,
+        "2": 5,
+        "3": 5,
+        "4": 0,
+        "5": 10
+      }
+    },
+    {
+      "id": 6,
+      "name": "หน่วยเลือกตั้งที่ 6",
+      "districtId": 2,
+      "voters": 250,
+      "voted": 200,
+      "ballots_received": 270,
+      "ballots_used": 200,
+      "ballots_good": 180,
+      "ballots_bad": 5,
+      "ballots_no_vote": 15,
+      "ballots_remaining": 70,
+      "candidate_votes": {
+        "1": 150,
+        "2": 20,
+        "3": 5,
+        "4": 5,
+        "5": 0
+      }
+    },
+    {
+      "id": 7,
+      "name": "หน่วยเลือกตั้งที่ 7",
+      "districtId": 2,
+      "voters": 300,
+      "voted": 250,
+      "ballots_received": 320,
+      "ballots_used": 250,
+      "ballots_good": 230,
+      "ballots_bad": 8,
+      "ballots_no_vote": 12,
+      "ballots_remaining": 70,
+      "candidate_votes": {
+        "1": 20,
+        "2": 150,
+        "3": 15,
+        "4": 20,
+        "5": 25
+      }
+    },
+    {
+      "id": 8,
+      "name": "หน่วยเลือกตั้งที่ 8",
+      "districtId": 2,
+      "voters": 200,
+      "voted": 160,
+      "ballots_received": 220,
+      "ballots_used": 160,
+      "ballots_good": 140,
+      "ballots_bad": 9,
+      "ballots_no_vote": 11,
+      "ballots_remaining": 60,
+      "candidate_votes": {
+        "1": 120,
+        "2": 5,
+        "3": 10,
+        "4": 0,
+        "5": 5
+      }
+    },
+    {
+      "id": 9,
+      "name": "หน่วยเลือกตั้งที่ 9",
+      "districtId": 2,
+      "voters": 190,
+      "voted": 170,
+      "ballots_received": 210,
+      "ballots_used": 170,
+      "ballots_good": 160,
+      "ballots_bad": 2,
+      "ballots_no_vote": 8,
+      "ballots_remaining": 40,
+      "candidate_votes": {
+        "1": 140,
+        "2": 5,
+        "3": 5,
+        "4": 10,
+        "5": 0
+      }
+    },
+    {
+      "id": 10,
+      "name": "หน่วยเลือกตั้งที่ 10",
+      "districtId": 2,
+      "voters": 110,
+      "voted": 100,
+      "ballots_received": 130,
+      "ballots_used": 100,
+      "ballots_good": 80,
+      "ballots_bad": 3,
+      "ballots_no_vote": 17,
+      "ballots_remaining": 30,
+      "candidate_votes": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 0,
+        "5": 20
+      }
+    }
+  ]
+}
